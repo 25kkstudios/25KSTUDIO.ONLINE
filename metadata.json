@@ -1,0 +1,6 @@
+{
+  "name": "25KSTUDIOS",
+  "description": "Systems That Liberate. Digital creative studio focused on Marketing, Website Design, and Digital Products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
