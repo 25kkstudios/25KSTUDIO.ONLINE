@@ -1,0 +1,28 @@
+<svg viewBox="0 0 800 800" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" fill="#000000" />
+  <g fill="#FFFFFF">
+    <!-- Wing Feather 1 (Top Primary) -->
+    <path d="M 276 172 C 288 232 328 328 402 418 C 384 380 348 306 316 238 C 298 198 286 180 276 172 Z" />
+    
+    <!-- Wing Feather 2 (Middle) -->
+    <path d="M 270 258 C 292 316 338 392 400 460 C 382 426 346 358 314 302 C 294 270 280 262 270 258 Z" />
+    
+    <!-- Wing Feather 3 (Lower) -->
+    <path d="M 294 338 C 316 384 360 444 406 492 C 394 468 360 416 334 374 C 314 350 304 342 294 338 Z" />
+    
+    <!-- Eagle Head + Beak + Chest + Diagonal of 2 + Base Swoop of 2 -->
+    <path d="M 426 320 C 438 308 460 306 486 318 C 498 323 506 331 507 336 C 508 341 499 346 488 348 C 478 349 472 356 470 362 C 465 375 455 394 440 420 C 408 474 376 534 344 594 C 320 638 304 672 296 686 L 290 694 L 320 694 C 354 694 404 691 454 681 C 496 670 534 684 552 696 C 528 688 486 678 442 683 C 390 688 342 696 304 696 L 284 696 L 294 678 C 318 630 358 554 398 486 C 424 438 442 400 448 376 C 450 360 446 350 438 344 C 430 336 423 330 426 320 Z" />
+    
+    <!-- Numeral 5 Top Bar -->
+    <path d="M 470 348 L 590 348 L 590 366 L 488 366 L 476 398 L 460 392 Z" />
+    
+    <!-- Numeral 5 Lower Loop -->
+    <path d="M 476 392 C 502 372 542 372 570 394 C 598 418 612 454 610 496 C 602 548 570 596 518 614 C 472 630 420 624 380 608 L 386 590 C 422 604 466 608 508 596 C 550 580 578 542 582 496 C 584 460 572 432 550 414 C 528 396 498 394 476 408 Z" />
+    
+    <!-- Baseline Swoop Accent -->
+    <path d="M 292 694 C 354 694 420 689 480 676 C 532 666 572 674 594 692 C 568 679 524 669 474 679 C 412 689 346 696 292 696 Z" />
+  </g>
+  
+  <!-- Wordmark: 25KSTUDIOS -->
+  <text x="400" y="750" text-anchor="middle" fill="#FFFFFF" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="34" letter-spacing="0.45em">25KSTUDIOS</text>
+</svg>
